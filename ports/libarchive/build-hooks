@@ -13,6 +13,7 @@ function hook_configure {
    ac_cv_func_fstatat=no \
    ac_cv_func_fstatvfs=no \
    ac_cv_func_readlinkat=no \
+   ac_cv_func_fchmod=no \
     $SRC/configure \
         ${ac_host:+"--host=${ac_host}"} \
         ${ac_build:+"--build=${ac_build}"} \
